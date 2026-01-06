@@ -1,0 +1,8 @@
+{
+  "name": "Copy of XaytiXX",
+  "description": "The ultimate short-video platform for gamers, featuring elite gameplay clips, AI-powered coaching, and a competitive community.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
